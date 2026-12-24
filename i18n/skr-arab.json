@@ -1,0 +1,15 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"preferenceslist-desc": "کہیں خاص ترجیح کیتے ساریاں ورتن آلا ترتیباں دی لسٹ بݨاندا ہے",
+	"preferenceslist-preferenceslist": "ترجیحاں دی لسٹ",
+	"preferenceslist-preferenceslist-intro": "ہیٹھ ترجیحاں دی فہرست ہے۔ سارے ورتن آلیاں دی اوں ترجیح نال فہرست ݙیکھݨ کیتے ہک یا ودھ چݨو۔",
+	"preferenceslist": "ترجیحاں دی لسٹ",
+	"action-preferenceslist": "سارے ورتن آلیاں دیاں ترجیحاں لسٹ کرو",
+	"preferenceslist-csv": "CSV دے طور تے ڈاؤن لوڈ کرو",
+	"preferenceslist-nofields": "کوئی خانہ کائنی چݨیا ڳیا۔",
+	"right-preferenceslist": "Special:PreferencesList صفحہ کھولو"
+}
